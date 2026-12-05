@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/jpe-ansible/ansible-productivity-apps/compare/v0.5.0...v0.5.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* track the shared Ansible collection at head ([#14](https://github.com/jpe-ansible/ansible-productivity-apps/issues/14)) ([3254426](https://github.com/jpe-ansible/ansible-productivity-apps/commit/32544269c59a3c67a076b684e40b23651575da98))
+
 ## [0.5.0](https://github.com/jpe-ansible/ansible-productivity-apps/compare/v0.4.0...v0.5.0) (2026-11-15)
 
 
