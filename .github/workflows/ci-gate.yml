@@ -20,5 +20,23 @@ jobs:
       pull-requests: read
     uses: JacobPEvans/.github/.github/workflows/_ansible-ci.yml@v1
     with:
-      emit_gate: true
       molecule: false
+
+  gate:
+    needs: [ci]
+    # A failed or cancelled job leaves `gate / Merge Gate` unreported, which
+    # blocks the merge.
+    if: >-
+      github.event_name == 'pull_request' && !cancelled() &&
+      !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled')
+    permissions:
+      contents: read
+      pull-requests: read
+      # Required for every profile: the `watchdog` job of the shared
+      # _ci-gate.yml requests actions: write to cancel this run on a queue
+      # timeout. A called workflow cannot exceed the caller's grant, so the run
+      # fails at startup without it.
+      actions: write
+    uses: JacobPEvans/.github/.github/workflows/_ci-gate.yml@v1
+    with:
+      profile: docs
