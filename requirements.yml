@@ -5,7 +5,7 @@ collections:
     version: v0.6.0
   - name: https://github.com/jpe-ansible/homelab-contracts.git#/ansible/
     type: git
-    version: main
+    version: v5
   - name: amazon.aws
     version: 12.1.0
   - name: community.hashi_vault
