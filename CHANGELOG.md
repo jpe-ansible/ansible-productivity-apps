@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/jpe-ansible/ansible-productivity-apps/compare/v0.5.1...v0.5.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **ci:** run the merge gate on every result ([#17](https://github.com/jpe-ansible/ansible-productivity-apps/issues/17)) ([06dd51c](https://github.com/jpe-ansible/ansible-productivity-apps/commit/06dd51c0d874a339d807d0296fb718ebb2643fb0))
+
 ## [0.5.1](https://github.com/jpe-ansible/ansible-productivity-apps/compare/v0.5.0...v0.5.1) (2026-12-05)
 
 
