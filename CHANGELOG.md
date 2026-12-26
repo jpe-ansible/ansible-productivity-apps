@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.1](https://github.com/jpe-ansible/ansible-productivity/compare/v0.12.0...v0.12.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** take every collection from its source repository ([#43](https://github.com/jpe-ansible/ansible-productivity/issues/43)) ([fde630d](https://github.com/jpe-ansible/ansible-productivity/commit/fde630d0edab3c245e4717461fdd140b07c166cb))
+
 ## [0.12.0](https://github.com/jpe-ansible/ansible-productivity/compare/v0.11.0...v0.12.0) (2026-12-26)
 
 
